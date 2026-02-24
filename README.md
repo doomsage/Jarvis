@@ -69,3 +69,18 @@ This project is designed for **automation, speed, extensibility, and real-world 
 
 ## 📂 Project Structure
 
+
+## 🌐 DoomsageOS by kunal dewangan (Browser Demo)
+
+A standalone futuristic website operating system experience with multi-app desktop, command palette, widgets, paint board, file explorer, and theme switching is available at:
+
+- `doomsageOS/index.html`
+
+### Run locally
+
+```bash
+cd doomsageOS
+python3 -m http.server 8000
+```
+
+Then open `http://localhost:8000`.

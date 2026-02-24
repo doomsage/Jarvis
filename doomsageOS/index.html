@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DoomsageOS by kunal dewangan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;600;700&family=Orbitron:wght@600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="boot-screen" id="bootScreen">
+    <h1>DoomsageOS</h1>
+    <p>by kunal dewangan // Hypercore initializing...</p>
+    <div class="boot-bar"><span id="bootBar"></span></div>
+  </div>
+
+  <main class="desktop" id="desktop" aria-label="DoomsageOS by kunal dewangan desktop">
+    <header class="topbar">
+      <div class="brand">DoomsageOS by kunal dewangan</div>
+      <div class="sysinfo">
+        <span id="networkStatus">NET: SECURE</span>
+        <span id="clock"></span>
+        <span id="date"></span>
+      </div>
+    </header>
+
+    <aside class="widgets">
+      <section class="widget">
+        <h3>System Pulse</h3>
+        <p>CPU Load: <strong id="cpuStat">0%</strong></p>
+        <p>Memory: <strong id="memStat">0%</strong></p>
+        <p>Shield: <strong>ACTIVE</strong></p>
+      </section>
+      <section class="widget">
+        <h3>Quick Actions</h3>
+        <button class="mini-btn" id="newNoteBtn">New Note</button>
+        <button class="mini-btn" id="openPaletteBtn">Command Palette</button>
+        <button class="mini-btn" id="notifyBtn">Show Notification</button>
+      </section>
+    </aside>
+
+    <section class="icons">
+      <button class="icon" data-app="terminal">⚡<span>Terminal</span></button>
+      <button class="icon" data-app="notes">📝<span>Notes</span></button>
+      <button class="icon" data-app="calc">🧮<span>Calc</span></button>
+      <button class="icon" data-app="files">📁<span>Files</span></button>
+      <button class="icon" data-app="music">🎵<span>Music</span></button>
+      <button class="icon" data-app="paint">🎨<span>Paint</span></button>
+      <button class="icon" data-app="settings">⚙️<span>Settings</span></button>
+      <button class="icon" data-app="about">🚀<span>About</span></button>
+    </section>
+
+    <section class="window-layer" id="windowLayer"></section>
+
+    <div class="notification-stack" id="notificationStack"></div>
+
+    <div class="palette hidden" id="palette">
+      <input id="paletteInput" placeholder="Type command: open terminal / open files / toggle theme" />
+      <ul id="paletteList"></ul>
+    </div>
+
+    <footer class="dock">
+      <button class="dock-btn" data-app="terminal">Terminal</button>
+      <button class="dock-btn" data-app="notes">Notes</button>
+      <button class="dock-btn" data-app="files">Files</button>
+      <button class="dock-btn" data-app="music">Music</button>
+      <button class="dock-btn" data-app="settings">Settings</button>
+    </footer>
+  </main>
+
+  <template id="windowTemplate">
+    <article class="window" role="dialog" aria-modal="false">
+      <header class="window-head">
+        <h2></h2>
+        <div class="window-controls">
+          <button class="minimize" title="Minimize">—</button>
+          <button class="maximize" title="Maximize">▢</button>
+          <button class="close" title="Close">✕</button>
+        </div>
+      </header>
+      <div class="window-body"></div>
+    </article>
+  </template>
+
+  <script src="app.js"></script>
+</body>
+</html>
